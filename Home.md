@@ -4,7 +4,7 @@ These techniques, however use python machine learning libraries and thus they ca
 
 This project is mainly of implementing the above mentioned paper in Javascript for it to run as a browser plugin. Since javascript doesn’t have much ML libraries support and considering the processing power the client machines, the approach needs to be made lightweight.
 
-**Dataset:** [UCI Repository](https://archive.ics.uci.edu/ml/datasets/phishing+websites)
+**Dataset:** [UCI Repository](https://archive.ics.uci.edu/ml/datasets/phishing+websites)  
 **Technique:** Random Forest Classifier
 
 ## References
