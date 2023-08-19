@@ -1,5 +1,5 @@
-*This requires you to turn on developer mode in chrome extensions. Navigate to `chrome://extensions/` and turn on developer mode.*
+*Chrome does not allow offloading packed extensions. Use the load unpacked option*
 
-1. You may consider using packed release version of this plugin. Download latest release from [here](https://github.com/picopalette/phishing-detection-plugin/releases) and ignore any warnings. Drag the downloaded `.crx` file into the `chrome://extensions/` page.
+1. This requires you to turn on developer mode in chrome extensions. Navigate to `chrome://extensions/` and turn on developer mode.
 
-2. For unpacked versions, select **load unpacked** and choose the `frontend` directory of this repository.
+2. For unpacked loading, select **load unpacked** and choose the `frontend` directory of this repository.
